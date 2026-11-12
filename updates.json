@@ -1,5 +1,29 @@
 [
   {
+    "version": "1.7.2",
+    "date": "2026-11-12",
+    "title": "#void has house rules now: one line at the top of the room, set by…",
+    "tags": [
+      "new",
+      "fix",
+      "imp"
+    ],
+    "items": [
+      {
+        "category": "new",
+        "text": "#void has house rules now: one line at the top of the room, set by the moderators."
+      },
+      {
+        "category": "imp",
+        "text": "a mute tells you why. the moment a moderator mutes you in #void you see the duration and the reason, and the line you get when you try to post says it too."
+      },
+      {
+        "category": "fix",
+        "text": "\"show timestamps\" in settings now applies to #void as well, not only the private chat."
+      }
+    ]
+  },
+  {
     "version": "1.7.1",
     "date": "2026-10-29",
     "title": "private chat: the cursor is back where you tap.",
