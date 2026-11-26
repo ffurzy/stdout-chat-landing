@@ -44,8 +44,8 @@ stdout.chat is a text-only social chat app for iPhone (iOS 17.6+) with a termina
 ## Guides
 
 - [All guides](https://stdout.chat/guides): index of every guide below
-- [Omegle alternatives for text chat only](https://stdout.chat/omegle-alternatives-text-only): text-first alternatives verified September 2026, clones named, what "unmoderated" really gets you
-- [Whisperly alternatives](https://stdout.chat/whisperly-alternatives): text-only and no-video alternatives to Whisperly; Chatous flagged, StrangerLine explained
+- [Omegle alternatives for text chat only](https://stdout.chat/omegle-alternatives-text-only): text-first alternatives verified November 2026, clones named, what "unmoderated" really gets you
+- [Whisperly alternatives](https://stdout.chat/whisperly-alternatives): what Whisperly is, text-only and no-video apps and sites like it; Chatous and StrangerLine flagged
 - [Talk to strangers without video](https://stdout.chat/talk-to-strangers-without-video): text-only apps and sites compared, then how to do it well
 - [Chat with interests](https://stdout.chat/chat-with-interests): apps and text-only rooms that match people by shared interests
 - [Anonymous chat apps with no phone number or sign-up](https://stdout.chat/anonymous-chat-no-phone-number): what each app really asks for at sign-up; stdout.chat collects nothing
