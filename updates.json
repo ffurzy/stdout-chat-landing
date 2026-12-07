@@ -1,5 +1,36 @@
 [
   {
+    "version": "1.7.3",
+    "date": "2026-12-07",
+    "title": "friends.",
+    "tags": [
+      "new",
+      "imp"
+    ],
+    "items": [
+      {
+        "category": "new",
+        "text": "friends. tap a nick in #void → add to friends. when they accept you can ping each other any time: it opens a live private chat, nothing is stored."
+      },
+      {
+        "category": "new",
+        "text": "inbox. \"* 3 new\" at the top of the main screen opens what you missed: answers, mentions, invites, friend requests. a missed invite has \"invite back\"."
+      },
+      {
+        "category": "new",
+        "text": "first-timers in #void wear a \"new\" tag on their first line. say hi."
+      },
+      {
+        "category": "imp",
+        "text": "invites to a private chat have no daily limit any more."
+      },
+      {
+        "category": "imp",
+        "text": "missed an answer because notifications were off? the room offers to turn them on."
+      }
+    ]
+  },
+  {
     "version": "1.7.2",
     "date": "2026-11-12",
     "title": "#void has house rules now: one line at the top of the room, set by…",
