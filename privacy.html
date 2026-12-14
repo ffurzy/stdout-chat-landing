@@ -89,7 +89,7 @@
     <h1 class="page-title">private.<br/>ephemeral.<br/><span class="green">text only.</span></h1>
     <p class="page-sub">We collect as little as possible. We do not attempt to identify you. Messages are not stored after a session ends.</p>
     <div class="page-meta">
-      <span>last updated <b>December 6, 2026</b></span>
+      <span>last updated <b>December 14, 2026</b></span>
       <span>applies to <code>stdout.chat</code> iOS &amp; web</span>
       <span>version <b>2.1</b></span>
     </div>
@@ -151,7 +151,7 @@
         <p>The Device ID is not used for tracking across apps or services and is not shared with third parties for advertising purposes.</p>
 
         <h3>Friends and Inbox</h3>
-        <p>If you add someone as a friend, we store a link between your Device ID and theirs until either of you removes it or deletes their account. A friend can see whether you are in the app right now and roughly when you were last active. Conversations with friends are ordinary one-to-one sessions: message content is not stored.</p>
+        <p>If you add someone as a friend, we store a link between your Device ID and theirs until either of you removes it or deletes their account. A friend can see whether you are in the app right now and roughly when you were last active. Each pair of friends has a room for two. Lines written there are stored on our servers for up to 24 hours so that a friend who is not in the app can read them later, then deleted automatically; they are deleted sooner if either of you removes the other from friends, blocks the other, or deletes their account. Nobody but the two of you is shown these lines; if one of you reports a line, that line and the few before it are passed to moderation.</p>
         <p>The inbox keeps a record of events addressed to you — a reply, a mention, a reaction, a tip, a missed invite, a friend request — for 7 days. It records who did what and to which #void line, not the text of the message; the text is shown only while the line itself still exists in #void.</p>
 
         <h3>IP Address</h3>
@@ -264,10 +264,11 @@
             <tr><th>DATA TYPE</th><th>RETENTION PERIOD</th></tr>
           </thead>
           <tbody>
-            <tr><td>Message content</td><td>Not stored after a session ends — exists only in memory during an active session</td></tr>
+            <tr><td>Message content (one-to-one sessions)</td><td>Not stored after a session ends — exists only in memory during an active session</td></tr>
             <tr><td>Reported message content</td><td>Retained temporarily for moderation review, then deleted</td></tr>
             <tr><td>Shout content (public broadcasts)</td><td>Up to 12 months, or until removed by moderation / on request</td></tr>
             <tr><td>#void messages (posted from the app or the terminal)</td><td>Deleted after 24 hours; hidden immediately when moderated</td></tr>
+            <tr><td>Messages to friends (a room for two)</td><td>Deleted after 24 hours, or sooner when the friendship ends or either account is deleted</td></tr>
             <tr><td>Friend links</td><td>Until removed by either side, or the account is deleted</td></tr>
             <tr><td>Inbox events</td><td>Deleted after 7 days</td></tr>
             <tr><td>Connection logs</td><td>Up to 30 days, then deleted by automated cleanup</td></tr>
