@@ -1,5 +1,37 @@
 [
   {
+    "version": "1.7.4",
+    "date": "2026-12-22",
+    "title": "a room for you and a friend.",
+    "tags": [
+      "new",
+      "fix",
+      "imp"
+    ],
+    "items": [
+      {
+        "category": "new",
+        "text": "a room for you and a friend. leave a line any time — they see it when they are back. everything in it dissolves in 24h."
+      },
+      {
+        "category": "new",
+        "text": "lines in another language. hold one → translate, and that language arrives translated from then on. done on your phone, nothing is sent anywhere. [new] a push when a friend opens the app, and one when #void gets busy. both have a switch in settings."
+      },
+      {
+        "category": "imp",
+        "text": "easier to read. grey text is brighter in every theme, the smallest captions are bigger."
+      },
+      {
+        "category": "imp",
+        "text": "the first screens look like the rest of the app, and show the real numbers."
+      },
+      {
+        "category": "fix",
+        "text": "the back button in the dashboard is easier to hit."
+      }
+    ]
+  },
+  {
     "version": "1.7.3",
     "date": "2026-12-07",
     "title": "friends.",
