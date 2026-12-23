@@ -10,7 +10,7 @@ stdout.chat is a text-only social chat app for iPhone (iOS 17.6+) with a termina
 - **No accounts**: no phone number, email, or personal data collected. Just open the app and start.
 - **Interest-based matching**: users set up to 5 topics; pairing prioritizes overlap.
 - **Conversation quality**: ranking rewards meaningful exchanges, not engagement gaming.
-- **Privacy-first**: ephemeral chats, no message storage beyond session, no identity persistence.
+- **Privacy-first**: one-to-one chats are not kept after the session; lines in #void and in a room with a friend are deleted after 24 hours.
 - **Built-in moderation**: report and block one-tap; quality matching filters toxic actors.
 - **18+ only**: adult users; in-app age gating; community moderation.
 
@@ -19,7 +19,14 @@ stdout.chat is a text-only social chat app for iPhone (iOS 17.6+) with a termina
 - **#void, the public room**: one text channel for everyone in the app; lines dissolve after 24 hours; hold a line to react with any emoji, reply, or tip the author ★ (credits); a weekly top-3 of authors; invite someone from #void into a private chat.
 - **Missions and streaks**: small daily goals in #void and a streak counter, with an optional reminder push.
 - **Terminal client 0.6**: `npx stdout-chat` reads and posts to #void, `/r <nick>` replies, timestamps instead of ids.
-- **Admins post links in chat; everyone else's links are blocked** except links to stdout.chat itself (invites).
+- **Links**: ordinary links are allowed in #void (link shorteners and bare IP addresses are refused); in one-to-one chat links stay blocked.
+
+## Since 1.7.3 and 1.7.4 (December 2026)
+
+- **Friends and inbox**: keep in touch with people you met in the app, with no phone number and no contact list involved; an inbox keeps replies, mentions and missed invites for 7 days.
+- **A room for two**: the #void screen for you and one friend; a line can be left while the friend is away and waits up to 24 hours.
+- **Line translation**: hold a line to translate it, then lines in that language are translated automatically. Translation runs on the iPhone (iOS 18 or later); the text is not sent to a translation service.
+- **Presence pushes**: an optional push when a friend opens the app or when #void gets busy.
 
 ## Common questions
 
