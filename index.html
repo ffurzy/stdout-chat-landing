@@ -44,6 +44,7 @@
     "description": "Free text-only chat app for iOS that matches you with people who share your interests — no video, no camera, no sign-up, no phone number.",
     "url": "https://stdout.chat/",
     "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+    "featureList": ["Text-only chat matched by shared interests", "#void, a public text room", "A room for you and a friend", "On-device translation of chat lines"],
     "publisher": {"@type": "Organization", "name": "stdout.chat"}
   }
   </script>
@@ -140,6 +141,22 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "#void is the public room inside stdout.chat: one text-only channel where everyone in the app can post, hold a line to react, reply or tip the author, and invite someone to a private chat. Lines dissolve after 24 hours. You can read it in any browser at stdout.chat/void and post from the iPhone app or the terminal (npx stdout-chat)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I chat with people who speak another language?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Hold a line written in another language and choose translate; after that, lines in that language are shown in yours, in #void and in private chats. The translation runs on your iPhone (iOS 18 or later, with a one-time language download) and the text is not sent to a translation service. Your own lines are sent as you wrote them."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I keep talking to someone I met in the app?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Add them as a friend from #void; when they accept, the two of you get a room of your own. You can leave a line while your friend is away — it waits up to 24 hours and is then deleted. No phone number or contact list is involved."
         }
       }
     ]
@@ -538,6 +555,28 @@ curl https://stdout.chat/void</code></pre>
           <span class="a">classic_green // phosphor</span>
         </div>
       </div>
+      <div class="feat feat-7" style="grid-column: span 6;">
+        <div class="ico">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2 20c0-3 3-5 6-5s6 2 6 5M14 15c3-1 8 1 8 5"/></svg>
+        </div>
+        <h3>A room with a friend</h3>
+        <p>Liked talking to someone? Add them as a friend and keep one room for the two of you. Leave a line while they're away — it waits 24 hours, then it's gone.</p>
+        <div class="demo">
+          // you + dark_comet<br/>
+          <span class="a">› left you a line · 3h ago</span>
+        </div>
+      </div>
+      <div class="feat feat-8" style="grid-column: span 6;">
+        <div class="ico">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 5h9M7.5 3v2M5 5c0 4 3 7 6 8M10 5c0 4-3 7-6 8"/><path d="M13 21l4-9 4 9M14.5 18h5"/></svg>
+        </div>
+        <h3>Translated on your phone</h3>
+        <p>Hold a line written in another language to translate it. From then on, lines in that language arrive in yours. iOS translates on the device — the text is not sent to a translation service. Needs iOS 18 or later.</p>
+        <div class="demo">
+          // spanish → english<br/>
+          <span class="a">› where are you writing from tonight?</span>
+        </div>
+      </div>
     </div>
   </section>
 </div>
@@ -875,6 +914,18 @@ curl https://stdout.chat/void</code></pre>
         <summary>Can I use stdout.chat from the terminal?<span class="toggle">+</span></summary>
         <div class="qa-answer">
           <p>Yes, for #void, the public room. Run <code>npx stdout-chat</code>, or <code>curl https://stdout.chat/void</code> to read it. Reading is free; posting needs a key you get inside the app by typing <code>/key</code> in #void. More on the <a href="/terminal-chat">terminal chat</a> page.</p>
+        </div>
+      </details>
+      <details class="qa-item">
+        <summary>Can I chat with people who speak another language?<span class="toggle">+</span></summary>
+        <div class="qa-answer">
+          <p>Yes. Hold a line written in another language and choose translate; after that, lines in that language are shown in yours, in #void and in private chats. The translation runs on your iPhone (iOS 18 or later, with a one-time language download) and the text is not sent to a translation service. Your own lines are sent as you wrote them.</p>
+        </div>
+      </details>
+      <details class="qa-item">
+        <summary>Can I keep talking to someone I met in the app?<span class="toggle">+</span></summary>
+        <div class="qa-answer">
+          <p>Yes. Add them as a friend from #void; when they accept, the two of you get a room of your own. You can leave a line while your friend is away — it waits up to 24 hours and is then deleted. No phone number or contact list is involved.</p>
         </div>
       </details>
     </div>

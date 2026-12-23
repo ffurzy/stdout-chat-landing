@@ -226,6 +226,7 @@ h2.section-title em{ font-style:italic; font-weight:500; color:var(--text-dim); 
 .feat-4{ grid-column: span 3; }
 .feat-5{ grid-column: span 4; }
 .feat-6{ grid-column: span 5; }
+.feat-7, .feat-8{ grid-column: span 6; }
 
 /* =========================================================
    Rank ladder
